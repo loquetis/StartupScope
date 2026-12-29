@@ -11,3 +11,7 @@ Lists everything that starts with Windows and lets you switch items off and on a
 - **Safety:** items are acted on by opaque id only (the browser never sends a registry path, task name or file path); commands run as argument lists (no shell); service and task names are validated; CSV export neutralises formulas; nothing is sent anywhere.
 - **Tests:** `python tests/test_engine.py` (parsing, StartupApproved bytes, scan, signatures, impact, toggles, undo, backups, failures), `tests/test_server.py`, `tests/uitest.py` (headless Chrome; fake Windows from `tests/fakeplat.py`), `tests/test_should_exit.py`, and on Windows `tests/test_windows.py` (real registry/tasks/signatures; touches only `StartupScopeTest-*` items).
 - **Not code-signed.** SmartScreen may warn.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
