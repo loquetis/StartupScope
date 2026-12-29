@@ -1,0 +1,89 @@
+name: Bug report
+description: Report a problem with StartupScope
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as you can.
+        Do **not** use this form for security vulnerabilities; follow the [security policy](https://github.com/loquetis/StartupScope/security/policy) instead.
+  - type: input
+    id: version
+    attributes:
+      label: StartupScope version
+      description: Shown in the app About section, or in the release you installed (for example 1.0.0).
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      description: StartupScope is a Windows app. Tests can also run on other systems with a fake platform.
+      options:
+        - Windows 11
+        - Windows 10
+        - Other Windows
+        - Not Windows (development / tests)
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version details
+      description: Edition and build if you know them (for example Windows 11 24H2, build 26100).
+      placeholder: Windows 11 24H2
+    validations:
+      required: false
+  - type: dropdown
+    id: install
+    attributes:
+      label: How are you running StartupScope?
+      options:
+        - Packaged StartupScope.exe
+        - From source (python launcher.py)
+        - Tests only
+    validations:
+      required: true
+  - type: dropdown
+    id: admin
+    attributes:
+      label: Were you running as administrator?
+      options:
+        - "No"
+        - "Yes"
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, in order?
+      placeholder: |
+        1. Start StartupScope
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Paste relevant lines from `%APPDATA%\StartupScope\startupscope.log` if you can, and attach screenshots. Remove personal paths or account names if needed.
+      render: shell
+    validations:
+      required: false

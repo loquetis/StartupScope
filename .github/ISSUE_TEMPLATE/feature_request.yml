@@ -1,0 +1,55 @@
+name: Feature request
+description: Suggest an improvement for StartupScope
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature. Describe the problem and the change you have in mind.
+  - type: input
+    id: version
+    attributes:
+      label: StartupScope version
+      description: Version you are using, if relevant.
+      placeholder: 1.0.0
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Other Windows
+        - Not Windows (development / tests)
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What is missing or hard to do today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should StartupScope behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, examples, or related issues.
+    validations:
+      required: false
