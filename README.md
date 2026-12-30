@@ -15,3 +15,7 @@ Lists everything that starts with Windows and lets you switch items off and on a
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
